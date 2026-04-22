@@ -1,0 +1,12 @@
+C:\Users\Rachelle Rivera\source\repos\GradeCalculator\GradeCalculator\obj\Debug\GradeCalculator.vbproj.AssemblyReference.cache
+C:\Users\Rachelle Rivera\source\repos\GradeCalculator\GradeCalculator\obj\Debug\GradeCalculator.Form1.resources
+C:\Users\Rachelle Rivera\source\repos\GradeCalculator\GradeCalculator\obj\Debug\GradeCalculator.Resources.resources
+C:\Users\Rachelle Rivera\source\repos\GradeCalculator\GradeCalculator\obj\Debug\GradeCalculator.vbproj.GenerateResource.cache
+C:\Users\Rachelle Rivera\source\repos\GradeCalculator\GradeCalculator\obj\Debug\GradeCalculator.vbproj.CoreCompileInputs.cache
+C:\Users\Rachelle Rivera\source\repos\GradeCalculator\GradeCalculator\bin\Debug\GradeCalculator.exe.config
+C:\Users\Rachelle Rivera\source\repos\GradeCalculator\GradeCalculator\bin\Debug\GradeCalculator.exe
+C:\Users\Rachelle Rivera\source\repos\GradeCalculator\GradeCalculator\bin\Debug\GradeCalculator.pdb
+C:\Users\Rachelle Rivera\source\repos\GradeCalculator\GradeCalculator\bin\Debug\GradeCalculator.xml
+C:\Users\Rachelle Rivera\source\repos\GradeCalculator\GradeCalculator\obj\Debug\GradeCalculator.exe
+C:\Users\Rachelle Rivera\source\repos\GradeCalculator\GradeCalculator\obj\Debug\GradeCalculator.xml
+C:\Users\Rachelle Rivera\source\repos\GradeCalculator\GradeCalculator\obj\Debug\GradeCalculator.pdb
